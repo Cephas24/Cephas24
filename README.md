@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi there 👋<br><br>I'm a Data Science student passionate about Artificial Intelligence, Machine Learning, and Software Development.<br><br>🎓 Currently pursuing an engineering degree in Data Science.<br><br>💡 My interests include:<br>- Artificial Intelligence (AI)<br>- Machine Learning & Data Science<br>- Data Analysis and Visualization<br>- Software Engineering<br>- Cloud Technologies<br>- Startup Building & Innovation<br><br>🚀 I enjoy building projects that combine technology, problem-solving, and real-world impact. <br>           My goal is what ?  My goal is to leverage AI and data-driven solutions to create useful products and contribute to meaningful innovations and OpenSources projects.<br><br>📚 Currently learning and working on:<br>- Machine Learning<br>- Natural Language Processing (NLP)<br>- Data Engineering<br>- MLOps<br>- Cloud Computing<br><br># Hi there 👋<br><br>I'm a Data Science student passionate about Artificial Intelligence, Machine Learning, and Software Development.<br><br>🎓 Currently pursuing an engineering degree in Data Science.<br><br>💡 My interests include:<br>- Artificial Intelligence (AI)<br>- Machine Learning & Data Science<br>- Data Analysis and Visualization<br>- Software Engineering<br>- Cloud Technologies<br>- Startup Building & Innovation<br><br>🚀 I enjoy building projects that combine technology, problem-solving, and real-world impact. My goal is to leverage AI and data-driven solutions to create useful products and contribute to meaningful innovations.<br><br>📚 Currently learning:<br>- Machine Learning<br>- Natural Language Processing (NLP)<br>- Data Engineering<br>- MLOps<br>- Cloud Computing<br><br>🌍 Open to collaborations on Data Science, AI, and software projects.<br><br>📫 Feel free to connect and explore my repositories!<br>🌍 Open to collaborations on Data Science, AI, and software projects.<br><br>📫 Feel free to connect and explore my repositories!
 
-<!--
-**Cephas24/Cephas24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cephassandwidi61@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Cephas24&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Cephas24&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Cephas24&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
